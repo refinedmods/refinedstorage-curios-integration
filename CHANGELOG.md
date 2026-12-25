@@ -7,6 +7,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+-   Support for the Wireless Network Monitor.
+
 ## [2.0.1] - 2026-04-26
 
 ### Fixed

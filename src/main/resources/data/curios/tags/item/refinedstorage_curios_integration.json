@@ -7,6 +7,8 @@
     "refinedstorage:creative_wireless_grid",
     "refinedstorage:wireless_autocrafting_monitor",
     "refinedstorage:creative_wireless_autocrafting_monitor",
+    "refinedstorage:wireless_network_monitor",
+    "refinedstorage:creative_wireless_network_monitor",
     {
       "id": "refinedstorage_quartz_arsenal:wireless_crafting_grid",
       "required": false
