@@ -20,7 +20,6 @@ repositories {
 refinedarchitect {
     modId = "refinedstorage_curios_integration"
     neoForge()
-    sonarQube("refinedmods_refinedstorage-curios-integration", "refinedmods")
     publishing {
         maven = true
         curseForge = "1230729"
