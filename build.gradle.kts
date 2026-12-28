@@ -35,8 +35,8 @@ base {
     archivesName.set("refinedstorage-curios-integration")
 }
 
-val refinedstorageVersion: String by project
-val curiosVersion: String by project
+val refinedstorageVersion = providers.gradleProperty("refinedstorageVersion").get()
+val curiosVersion = providers.gradleProperty("curiosVersion").get()
 
 dependencies {
     api("com.refinedmods.refinedstorage:refinedstorage-neoforge:${refinedstorageVersion}")
